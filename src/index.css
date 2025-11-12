@@ -1,0 +1,25 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* helper: subtle cyber grid & glow (used by pages) */
+:root{
+  --cyber-cyan: rgba(34,211,238,1); /* cyan */
+  --cyber-cyan-30: rgba(34,211,238,0.30);
+}
+
+.bg-cyber {
+  background: linear-gradient(180deg,#0b0f1a 0%, #050609 100%);
+}
+
+/* overlay grid used in pages */
+.bg-grid-overlay {
+  background-image:
+    linear-gradient(90deg, rgba(34,211,238,0.06) 1px, transparent 1px),
+    linear-gradient(rgba(34,211,238,0.06) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* neonish text shadow helper */
+.text-neon {
+  text-shadow: 0 4px 18px rgba(34,211,238,0.08), 0 0 8px rgba(34,211,238,0.06);
+}
